@@ -1,5 +1,33 @@
-# 💫 About Me:
-I'm Priyal Trambadia, a Computer Engineering student graduating in 2027, passionate about building practical AI-powered applications.<br><br>I specialize in Python and enjoy exploring Machine Learning, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Agents.<br><br>I have hands-on project experience building AI applications, including an Automated Research Assistant, an AI Resume Analyzer skill published on Agensi.io, and machine learning-based prediction systems.<br><br>I enjoy solving real-world problems, experimenting with emerging AI technologies, and turning ideas into working products.<br><br>Currently, I'm focused on strengthening my AI engineering skills and looking for opportunities to contribute to innovative AI/ML projects.<br><br>**My goal:** Build intelligent, reliable, and impactful AI solutions. 🚀
+# 💫 About Me
+
+👋 Hey there! I'm **Priyal Trambadia** — a Computer Engineering student (2027) who loves turning ideas into intelligent solutions.
+
+🤖 **I don't just explore AI — I build with it!**
+
+I'm passionate about developing practical AI applications using Python, Machine Learning, Generative AI, LLMs, RAG, and AI Agents.
+
+### 🚀 What I've Been Building
+- 🔎 **ResearchAI:** An AI-powered automated research assistant.
+- 📄 **Smart Resume Analyzer:** Published an AI resume analysis skill on Agensi.io.
+- ❤️ **CardioScan AI:** A machine learning-based health prediction application.
+- 🧠 **Adaptive Learning Platform:** Exploring AI-powered personalized learning.
+
+### 🛠️ What I'm Exploring
+- Generative AI & LLM Application Development
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Intelligent Workflows
+- Machine Learning & Deep Learning
+- Building and deploying real-world AI applications
+
+### 🎯 My Current Mission
+Turning complex problems into practical AI solutions, writing better code, and growing as an AI/ML Engineer.
+
+### ⚡ A Little More About Me
+- 💡 I love experimenting with new AI technologies.
+- 🔍 I enjoy solving problems and learning by building.
+- 🤝 Open to AI/ML internships, collaborations, and exciting opportunities.
+
+**"Think. Build. Experiment. Improve. Repeat."** 🚀
 
 
 ## 🌐 Socials:
